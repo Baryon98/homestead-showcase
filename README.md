@@ -2,7 +2,7 @@
 
 **Plan a homestead before you buy it, build it or plant it.** Homestead is a Windows app that adds up what it will cost, lays your land out in 3D, works out the water and power, and keeps an almanac of what to plant and when. It works offline, and your plans stay in a folder you own.
 
-**[Download Homestead 4.3.0 for Windows (UNFINISHED)](https://github.com/Baryon98/homestead-showcase/releases/tag/v4.3.0)** · by [Baryon98](https://github.com/Baryon98)
+**[Download Homestead 4.4.2 for Windows (UNFINISHED)](https://github.com/Baryon98/homestead-showcase/releases/tag/v4.4.2)** · by [Baryon98](https://github.com/Baryon98)
 
 ![A real 60 acres in 3D, with its buildings, trees, roads and pond](docs/images/layout.webp)
 
@@ -27,9 +27,9 @@ The calculators cover the bigger questions: a loan payment, how long saving up t
 
 Start from made-up hills, or type the coordinates of real land in Kentucky and get its real ground, aerial photo, roads, creeks, buildings and trees. Place a house, barn, garden or well at true size, walk around at eye level, and see sun and shade on any day. It also marks where there is room to build, what is too steep and where water runs, and can add soil types and flood zones from federal maps.
 
-| Hours of sun in December | Room to build and plant |
+| Walk it at eye level | Room to build and plant |
 | --- | --- |
-| ![Hours of sun on the ground in December, with shade from the trees](docs/images/sun.webp) | ![Gentle ground in green, with spots marked for a house, garden and barn](docs/images/land-tells-you.webp) |
+| ![Walking down a lane between trees](docs/images/walk.webp) | ![Gentle ground in green, with spots marked for a house, garden and barn](docs/images/land-tells-you.webp) |
 
 ### The Almanac
 
@@ -68,7 +68,7 @@ An optional Docker server keeps one copy at home for the Windows app and your ph
 
 ## Try it
 
-1. Get `Homestead-Setup-4.3.0.exe` from the [download page](https://github.com/Baryon98/homestead-showcase/releases/tag/v4.3.0). It needs 64-bit Windows 10 or 11 and about 15 MB, and no administrator rights.
+1. Get `Homestead-Setup-4.4.2.exe` from the [download page](https://github.com/Baryon98/homestead-showcase/releases/tag/v4.4.2). It needs 64-bit Windows 10 or 11 and about 15 MB, and no administrator rights.
 2. Windows shows an "unknown publisher" warning, because the installer isn't signed yet. Choose **More info**, then **Run anyway**. The download page lists the file's SHA-256 if you want to check it first.
 3. Pick a name and answer the setup questions, or choose **Start blank**.
 
@@ -83,7 +83,7 @@ Uninstalling leaves your data alone.
 | Core | Go. It runs the whole app over HTTP and knows nothing about Windows, so the desktop app and the server share it |
 | Window | [Wails 3](https://wails.io) and WebView2, so it needs no bundled browser |
 | Interface | Svelte 5 and TypeScript |
-| 3D | three.js, with some shaders of its own |
+| 3D | three.js, with its own shaders for the painted look |
 | Server | One Go program in an empty Docker image, with a read-only file system and no added privileges |
 | Installer | NSIS |
 
